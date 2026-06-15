@@ -1,0 +1,6 @@
+*.exe
+*.o
+*.out
+*.gch
+.DS_Store
+Thumbs.db
